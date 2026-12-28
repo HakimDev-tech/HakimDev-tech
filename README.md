@@ -1,39 +1,44 @@
-# Abdelhakim K. — Next.js & TypeScript Frontend Developer
+# HK Labs — Independent Digital Studio
 
-I build fast, responsive web interfaces and conversion-focused landing pages using **Next.js, React, TypeScript, and Tailwind CSS** — working **100% asynchronously** (email, GitHub, Figma, Loom) with clear scope, fixed timelines, and zero unnecessary meetings.
+I design and engineer fast, distinctive websites, interactive 3D web experiences, and focused SaaS interfaces using **Next.js, React, TypeScript, WebGL / GLSL shaders, and Playwright** — delivered **100% asynchronously** with clear scope, fixed timelines, and clean GitHub handoffs.
 
-**Contact:** [a.koumad.pro@gmail.com](mailto:a.koumad.pro@gmail.com) | **Portfolio:** [hakimtech.vercel.app](https://hakimtech.vercel.app)
-
----
-
-## How I Help
-
-- **SaaS & Product Landing Pages** — Clean, responsive Next.js & Tailwind builds ready for production.
-- **Figma-to-Code (White-Label)** — Pixel-accurate implementation for design studios and agencies needing extra frontend capacity.
-- **UI & Frontend Repairs** — Fixing layout bugs, mobile responsiveness, accessibility, and component structure on existing sites.
-- **AI & Automation Integrations** — Connecting web apps with n8n workflows, Supabase, and LLM APIs.
+**Contact:** [a.koumad.pro@gmail.com](mailto:a.koumad.pro@gmail.com) · **Studio:** [hakimtech.vercel.app](https://hakimtech.vercel.app)
 
 ---
 
-## Selected Projects
+## Capabilities
 
-### Frontend & Landing Pages
-- **[orbit-saas-landing-page](https://github.com/HakimDev-tech/orbit-saas-landing-page)** — Conversion-focused SaaS landing page with interactive workflow previews and dashboard UI (`TypeScript`).
-- **[frontend-rescue-lab](https://github.com/HakimDev-tech/frontend-rescue-lab)** — Before-and-after UI repairs, responsive fixes, accessibility improvements, and reusable components (`TypeScript`).
-- **[northline-construction-website](https://github.com/HakimDev-tech/northline-construction-website)** — Clean, responsive B2B service website structured for trust and qualified enquiries (`TypeScript`).
-- **[hk-labs-website](https://github.com/HakimDev-tech/hk-labs-website)** — Web development showcase highlighting modern frontend work and redesigns (`TypeScript`).
+- **Brand & Marketing Websites** — Editorial layout systems, responsive architecture, custom typography, SEO metadata, and dynamic Open Graph assets.
+- **Interactive 3D & Motion Systems** — Lightweight Three.js / native WebGL GLSL shaders with `prefers-reduced-motion` support and GPU lifecycle cleanup.
+- **SaaS Landing Pages & Product UIs** — Conversion-focused product storytelling, interactive workflow previews, and local-first prototypes.
+- **Technical Quality & Automation** — Strict TypeScript, WCAG AA contrast targets, Playwright E2E regression checks (`320px`–`1920px`), and AI/workflow integrations.
 
-### Next.js, AI & Workflow Automation
-- **[ai-pdf-processor-pipeline](https://github.com/HakimDev-tech/ai-pdf-processor-pipeline)** — AI document processing pipeline built with Next.js, n8n, Supabase, and LLM APIs.
-- **[university-ai-assistant](https://github.com/HakimDev-tech/university-ai-assistant)** — RAG-powered assistant with source citations and streaming responses (`Next.js`, `Supabase`, `pgvector`).
-- **[ai-email-assistant-n8n](https://github.com/HakimDev-tech/ai-email-assistant-n8n)** — n8n workflow classifying Gmail messages, drafting replies, and routing human approval via Telegram.
+---
+
+## Flagship Studio & Showcase Projects
+
+### Flagship Studio
+- **[HK-Labs](https://github.com/HakimDev-tech/HK-Labs)** — Independent digital studio site built on Next.js App Router with Three.js GLSL fluid shaders per concept study, dynamic `1200×630` Open Graph images, and structured JSON-LD (`TypeScript`, `Three.js`).
+
+### Unified Concept Portfolio (Obsidian / Cobalt Design System)
+- **[orbit-saas-landing-page](https://github.com/HakimDev-tech/orbit-saas-landing-page)** — B2B SaaS workflow orchestration concept featuring an interactive local-only workflow builder and ambient WebGL shader (`TypeScript`, `Next.js`).
+- **[northline-construction-website](https://github.com/HakimDev-tech/northline-construction-website)** — Residential construction showcase with dynamic project case studies, WebGL shader hero, and structured metadata (`TypeScript`, `Next.js`).
+- **[summit-ridge-roofing](https://github.com/HakimDev-tech/summit-ridge-roofing)** — Zero-dependency roofing contractor concept with native WebGL ridge shader, interactive system comparison tabs, and Playwright E2E suite (`HTML`, `CSS`, `JS`).
+- **[blue-dragon-demo](https://github.com/HakimDev-tech/blue-dragon-demo)** — Residential plumbing concept with native WebGL fluid-water shader, interactive service explorer tabs, and Playwright E2E checks (`HTML`, `CSS`, `JS`).
+
+### Engineering & Product Builds
+- **[allergenops-site](https://github.com/HakimDev-tech/allergenops-site)** — Standalone marketing site for AllergenOps with `/features`, `/pricing`, `/guide` pages and strict CSP headers (`HTML`, `CSS`, `JS`).
+- **[conversion-audit-delivery-kit](https://github.com/HakimDev-tech/conversion-audit-delivery-kit)** — Local-first static web app housing a 16-point deterministic conversion audit engine (`JavaScript`).
+- **[cutscript](https://github.com/HakimDev-tech/cutscript)** — Local-only silence detection and timeline XML/EDL export tool for DaVinci Resolve, Premiere Pro, and CapCut (`HTML`, `JS`).
+- **[traceloom](https://github.com/HakimDev-tech/traceloom)** — Deterministic 2D puzzle game powered by a custom C++ engine built with SDL3 (`C++`).
+- **[HK-3D-Racing-Engine](https://github.com/HakimDev-tech/HK-3D-Racing-Engine)** — Custom 3D racing engine project (`CMake`, `C++`).
 
 ---
 
 ## Working Style
 
-1. **Written brief & fixed scope** — You share a Figma file, existing site, or clear spec.
-2. **Async delivery** — Preview links on Vercel and concise written progress updates (no calls required).
-3. **Clean handoff** — Production code delivered via GitHub repository or pull request.
+1. **Written brief & fixed scope** — Share a Figma file, existing site, or focused product spec.
+2. **Async delivery** — Vercel previews, CI-verified pull requests, and concise written updates.
+3. **Clean handoff** — Production-ready source code delivered straight to your GitHub repository.
 
-Available for fixed-scope projects and agency overflow work. Reach out at **[a.koumad.pro@gmail.com](mailto:a.koumad.pro@gmail.com)**.
+Available for fixed-scope builds, redesigns, and agency engineering partnerships. Reach out at **[a.koumad.pro@gmail.com](mailto:a.koumad.pro@gmail.com)**.
